@@ -45,3 +45,5 @@ src/
 --off-white: #ece8e1; /* Primary text */
 ```
 
+![App Output](Hero.png)
+
